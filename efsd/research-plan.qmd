@@ -1,0 +1,327 @@
+---
+bibliography: references.bib
+link-citations: false
+csl: https://zotero.org/styles/vancouver-nlm
+number-sections: false
+format:
+  pdf:
+    pdf-engine: lualatex
+    mainfont: "Source Sans 3"
+    fontsize: 11pt
+    linestretch: 1
+    include-in-header:
+        text: |
+          \usepackage{placeins}
+          \setlength{\intextsep}{6pt}
+          \setlength{\floatsep}{6pt}
+          \setlength{\textfloatsep}{8pt}
+          \usepackage{changepage}
+execute:
+  echo: false
+  message: false
+  warning: false
+---
+
+```{=latex}
+\begin{center}{\Large\bfseries Research plan}\end{center}
+\vspace{-0.5em}
+```
+
+## Introduction
+
+**Objective**
+
+The objective of this study is to determine whether low- and high-risk subphenotypes of prediabetes differ in energy expenditure, substrate oxidation and metabolic flexibility, a physiological dimension that, to our knowledge, has not been examined across data-driven subphenotypes, and to explore how these characteristics relate to CGM-derived glucose patterns. Identifying such differences would help broaden our understanding of prediabetes subphenotypes.
+
+**Background**
+
+Prediabetes is a state of elevated blood glucose levels below the threshold for type 2 diabetes and is associated with increased risk of diabetes [@tabakPrediabetesHighriskState2012], cardiovascular disease and mortality [@vistisen2018]. It is defined by elevated HbA1c, impaired fasting glucose (IFG) or impaired glucose tolerance (IGT) after an oral glucose tolerance test (OGTT) [@americandiabetesassociationprofessionalpracticecommittee2025; @internationalexpertcommittee2009], criteria that capture the degree of dysglycaemia at a single time point. Recent research has shown substantial heterogeneity not only in diabetes [@ahlqvist2018], but also in prediabetes, with subgroups differing in insulin sensitivity, beta-cell function, visceral adiposity, hepatic fat and genetic risk, and in their trajectories of diabetes and related complications [@wagner2021; @stroebel2025; @chen2026; @jagannathan2026; @washirasaksiri2025]. These findings highlight the need not only to identify individuals with different metabolic risk profiles, but also to better understand the physiological mechanisms associated with these differences — an important knowledge gap related to prediabetes subphenotypes [@wagner2026].
+
+One potentially relevant dimension in this context is metabolic flexibility, the ability to adapt substrate oxidation to changes in substrate availability and energy demand [@goodpaster2017]. It can be assessed by indirect calorimetry from the respiratory exchange ratio (RER), the ratio of VCO₂ production to VO₂ consumption, which approximates the respiratory quotient (RQ) and ranges from 0.7 with predominantly fat oxidation to about 1.0 with predominantly carbohydrate oxidation @chen2020. During fasting, low insulin and high fatty acids availability favour fat oxidation, whereas postprandial glucose and insulin action promote carbohydrate oxidation and suppress lipolysis @galgani2008. Impairment of this shift, known as metabolic inflexibility @kelley2000, is well described in obesity and type 2 diabetes @hansen2025, whereas evidence in prediabetes is limited. Metabolic flexibility was lower in both isolated impaired fasting glucose and isolated impaired glucose tolerance compared with normal glucose tolerance [@færch2011; @corpeleijn2008] and, more recently, higher fasting RER was associated with higher fasting glucose and insulin concentrations, and lower fasting RER was associated with better glycaemic outcomes one year after a lifestyle intervention among individuals with impaired fasting glucose [@foppiani2025].
+
+Together, these findings suggest that metabolic flexibility is already impaired in prediabetes and that it is closely linked to insulin action, lipid handling and glucose regulation [@galgani2008; @goodpaster2017; @kelley2000]. Given that the recently identified subphenotypes in prediabetes exhibit metabolic characteristics beyond standard glycaemic categories [@wagner2021; @stroebel2025; @chen2026; @jagannathan2026; @washirasaksiri2025], RER-based assessment of metabolic flexibility among these subphenotypes may provide further understanding of their underlying biology. In particular, some of the high-risk subphenotypes are characterised by excess hepatic and visceral fat, with excess renal-sinus and pancreatic fat proposed as contributors. However, why these organ-specific fat depots accumulate in some individuals with prediabetes is not fully understood [@wagner2026], and whether this is related to differences in whole-body substrate oxidation and fuel selection has, to our knowledge, not been examined across the subphenotypes.
+
+Whole-room indirect calorimetry (WRIC) allows continuous measurement of energy expenditure and substrate oxidation over several hours and across standardised fasting, dietary and exercise protocols [@chen2020]. Combining WRIC with continuous measures of electrocardiography and accelerometry as well as continuous glucose monitoring (CGM) enables comprehensive differentiation of metabolic responses to physiological challenges. In particular, CGM-derived glucose patterns have been proposed as an emerging tool for identifying individuals at risk in prediabetes [@zahalka2024], and have been reported to predict glucose levels [@vandoorn2021] as well as glycaemic deterioration, incident type 2 diabetes and cardiovascular outcomes [@lutsker2026], but which metabolic traits they reflect remains unclear. Relating them to substrate oxidation and fuel selection through a standardised WRIC protocol may provide a deeper understanding of the biology of the subphenotypes in prediabetes.
+
+**Specific aims and hypotheses**
+
+The aim of this study is to characterise energy expenditure, substrate oxidation and metabolic flexibility between low- and high-risk prediabetes subphenotypes and to explore how they relate to CGM-derived glucose patterns. We hypothesise that subphenotypes in prediabetes are associated with distinct patterns of substrate oxidation and metabolic flexibility. Specifically, we expect subgroups with the most unfavourable metabolic profile to exhibit higher fasting RER and impaired metabolic flexibility, expressed as a lower ΔRER in response to the meal and exercise challenges.
+
+**Preliminary data**
+
+The proposed study builds on previous work in heterogeneity in prediabetes and on the deep phenotyping cohort in the DP-Next study. This section summarises these foundations and how they position us to assess how substrate metabolism relates to prediabetes subphenotypes and glucose patterns.
+
+[*Heterogeneity in prediabetes*]{.underline}
+
+ADDITION-PRO is a population-based cohort of Danish individuals at high risk of type 2 diabetes, sampled from the ADDITION-DK screening programme in general practice and examined in 2009–2011 (n = 2,082) [@johansenProtocolADDITIONPROLongitudinal2012]. Measures include a 75 g OGTT with glucose, insulin, GLP-1, GIP and glucagon, anthropometry and body composition, ultrasound-based abdominal fat distribution and hepatic fat content, and seven-day combined heart rate and accelerometer monitoring. The cohort further includes a biobank and registry follow-up for incident diabetes, cardiovascular disease and mortality. Using these data, we applied k-means clustering to five OGTT-derived measures (area under the curve glucose, GLP-1, GIP, insulin sensitivity and glucagon suppression) on 1,381 participants and identified three subgroups (Figure 1; unpublished data). Subgroups 1 and 2 had similar glucose responses and insulin sensitivity but markedly different GLP-1, GIP and glucagon responses (figure 1; unpublished data) and mortality (figure 2; unpublished data), indicating that these subgroups carry both physiological and prognostic information beyond standard glycaemic status. Together, this demonstrates our experience with data-driven phenotyping of dynamic physiological responses, which we extend to substrate metabolism in the present study.
+
+\begin{figure}[H]
+  \centering
+  \makebox[\textwidth][c]{%
+    \includegraphics[width=1.2\textwidth,height=0.36\textheight,keepaspectratio]{images/journal/fig_1.pdf}}
+  \caption{OGTT-characteristics across clusters. Each plot shows the cluster mean standardised levels (z scores) of AUC glucose, AUC GLP-1, AUC GIP, Gutt's insulin sensitivity index and glucagon suppression. Higher z scores indicate higher values for the respective measure.}
+  \label{fig-cluster-characteristics}
+\end{figure}
+\FloatBarrier
+
+[*DP-Next*]{.underline}
+
+In the DP-Next project, we aim to develop a new, sustainable strategy for prevention of type 2 diabetes. The project consists of four work packages. The proposed study is primarily related to work package 3, which will characterise heterogeneity among individuals with HbA1c-defined prediabetes. First, we establish a questionnaire cohort, in which we identify everyone aged 40–54 years with an HbA1c measurement within the past 12 months through registers and invite them to answer a questionnaire containing questions on medical history, diet, physical activity, personality traits and several other health-related topics. To date, questionnaires have been sent to individuals aged 40–49 years, and 9,222 have completed the questionnaire, including 1,321 with an HbA1c between 42–47 mmol/mol, of whom 1,081 have agreed to further contact (Figure 2). Invitations will be extended to ages 50–54 years in January 2027. <!-- numbers need to be updated after last batch in january -->
+
+```{r}
+library(ggplot2)
+
+#| label: fig-flow
+#| fig-cap: "**Questionnaire response and eligibility for the deep-phenotyping cohort in DP-Next.** Data as of 18 December 2026. Percentages are of individuals invited within each HbA1c group. Invitations to ages 50–54 start in January 2027."
+#| include: false
+
+# ---- 1. Tal og indstillinger (ret her) ------------------------------
+all <- c(sent = 60862, interacted = 16248, declined = 5170,
+         agreed = 11076, completed = 9222, contact = 7767)
+pre <- c(sent = 10862, interacted = 2583, declined = 927,
+         agreed = 1656, completed = 1321, contact = 1081)
+norm <- all - pre      # AFLEDT (alle minus prædiabetes) - tjek mod jeres data
+age_now <- "40–49"
+
+# logoer: PNG med transparent baggrund. Findes filen ikke, springes den over
+logo_file <- here::here("images", "dp-next-sdca.png")
+
+navy <- "#14213D"; teal <- "#0F766E"
+cx <- 3.6; dxs <- 1.7                       # figurens midte og søjleafstand
+fmt <- function(x) formatC(x, format = "d", big.mark = ",")
+n_lines <- function(x) ifelse(is.na(x), 0L, nchar(gsub("[^\n]", "", x)) + 1L)
+
+# ---- 2. Geometri ---------------------------------------------------------
+ly  <- c(6.55, 5.3, 4.3, 3.3, 2.3, 1.3, 0.3)   # y-midte pr. niveau
+bh  <- c(0.85, rep(0.72, 6))                    # højde pr. niveau
+top <- function(l) ly[l] + bh[l] / 2
+bot <- function(l) ly[l] - bh[l] / 2
+gap <- 0.03
+
+mk <- function(v, x, g_label, fills) {
+  pc <- function(k) 100 * v[[k]] / v[["sent"]]
+  data.frame(
+    lvl   = 2:6, x = x,
+    n     = c(v[["sent"]], v[["interacted"]], v[["agreed"]], v[["completed"]], v[["contact"]]),
+    p     = c(NA, pc("interacted"), pc("agreed"), pc("completed"), pc("contact")),
+    label = c(g_label, "Interacted with the invitation", "Agreed to participate",
+              "Completed the questionnaire", "Agreed to further contact"),
+    sub   = c(NA, sprintf("%s declined (%.1f%%)", fmt(v[["declined"]]), pc("declined")), NA, NA, NA),
+    fill  = fills
+  )
+}
+boxes <- rbind(
+  data.frame(lvl = 1, x = cx, n = all[["sent"]], p = NA, label = "Questionnaires sent",
+             sub = paste0("Aged ", age_now, " with an HbA1c measurement\nwithin the past 12 months (via registers)"),
+             fill = "#C3C7C8"),
+  mk(norm, cx - dxs, "Invited with normoglycaemia\n(HbA1c < 42 mmol/mol)",
+     c("#C3C7C8", "#B2CBC6", "#B2CBC6", "#B2CBC6", "#B9BDBE")),
+  mk(pre,  cx + dxs, "Invited with prediabetes\n(HbA1c 42–47 mmol/mol)",
+     c("#C3C7C8", "#B2CBC6", "#B2CBC6", "#B2CBC6", navy)),
+  data.frame(lvl = 7, x = cx + dxs, n = pre[["contact"]], p = NA,
+             label = "Eligible for inclusion in the\ndeep-phenotyping cohort",
+             sub = NA, fill = teal)
+)
+boxes$w   <- ifelse(boxes$lvl == 1, 4.2, 3.1)
+boxes$cy  <- ly[boxes$lvl]
+boxes$h   <- bh[boxes$lvl]
+boxes$n_lab <- ifelse(is.na(boxes$p), fmt(boxes$n), sprintf("%s (%.1f%%)", fmt(boxes$n), boxes$p))
+boxes$txt <- ifelse(boxes$fill %in% c(navy, teal), "white", navy)
+
+# tekstplacering inde i boksene
+nl_lab <- n_lines(boxes$label); nl_sub <- n_lines(boxes$sub)
+tot <- 0.20 + 0.15 * nl_lab + ifelse(nl_sub > 0, 0.04 + 0.14 * nl_sub, 0)
+tp  <- boxes$cy + tot / 2
+boxes$y_n   <- tp - 0.09
+boxes$y_lab <- tp - 0.20
+boxes$y_sub <- tp - 0.20 - 0.15 * nl_lab - 0.04
+
+# ---- 3. Pile og forbindelser -----------------------------------------
+ymid  <- (bot(1) + top(2)) / 2
+lines <- rbind(
+  data.frame(x = cx, xend = cx, y = bot(1) - gap, yend = ymid),
+  data.frame(x = cx - dxs, xend = cx + dxs, y = ymid, yend = ymid)
+)
+arrows <- rbind(
+  data.frame(x = c(cx - dxs, cx + dxs), xend = c(cx - dxs, cx + dxs),
+             y = ymid, yend = top(2) + gap),                                   # deling
+  do.call(rbind, lapply(c(cx - dxs, cx + dxs), function(x)
+    data.frame(x = x, xend = x, y = bot(2:5) - gap, yend = top(3:6) + gap))),  # søjlerne
+  data.frame(x = cx + dxs, xend = cx + dxs, y = bot(6) - gap, yend = top(7) + gap)  # -> eligible
+)
+
+# ---- 4. Logoer (valgfrie) ---------------------------------------------
+add_logo <- function(file, x, ytop, align = "left", h = 0.42, wmax = 2.0) {
+  if (!file.exists(file) || !requireNamespace("png", quietly = TRUE)) return(NULL)
+  img <- png::readPNG(file)
+  r <- dim(img)[2] / dim(img)[1]
+  w <- min(h * r, wmax); h <- w / r
+  xmin <- if (align == "left") x else x - w
+  annotation_raster(img, xmin = xmin, xmax = xmin + w, ymin = ytop - h, ymax = ytop,
+                    interpolate = TRUE)
+}
+
+# ---- 5. Figur ----------------------------------------------------------
+p <- ggplot() +
+  geom_segment(data = lines, aes(x = x, xend = xend, y = y, yend = yend),
+               colour = "#9AA0A6", linewidth = 0.6) +
+  geom_segment(data = arrows, aes(x = x, xend = xend, y = y, yend = yend),
+               arrow = arrow(length = unit(0.07, "in"), type = "closed"),
+               colour = "#9AA0A6", linewidth = 0.6) +
+  geom_rect(data = boxes,
+            aes(xmin = x - w / 2, xmax = x + w / 2, ymin = cy - h / 2, ymax = cy + h / 2,
+                fill = fill, colour = fill),
+            linewidth = 1.4, linejoin = "round") +
+  geom_text(data = boxes, aes(x = x, y = y_n, label = n_lab, colour = txt),
+            fontface = "bold", size = 4.4) +
+  geom_text(data = boxes, aes(x = x, y = y_lab, label = label, colour = txt),
+            vjust = 1, size = 3.1, lineheight = 0.95) +
+  geom_text(data = subset(boxes, !is.na(sub)),
+            aes(x = x, y = y_sub, label = sub, colour = txt),
+            vjust = 1, size = 2.8, fontface = "italic", lineheight = 0.95) +
+  scale_fill_identity() + scale_colour_identity() +
+  coord_cartesian(xlim = c(0, 7.2), ylim = c(-0.15, 7.15), expand = FALSE, clip = "off") +
+  theme_void(base_family = "sans") +
+  theme(plot.background = element_rect(fill = "white", colour = NA),
+        plot.margin = margin(6, 6, 6, 6))
+
+ggplot2::ggsave("images/dpnext_flow.pdf", p, width = 7.2, height = 7.75, dpi = 300)
+```
+
+![Questionnaire response and eligibility for the deep-phenotyping cohort in DP-Next. Percentages are of individuals invited within each HbA1c group.](images/dpnext_flow.pdf){#fig-flow fig-pos="H" width="80%"}
+
+Secondly, questionnaire respondents with an HbA1c between 42–47 mmol/mol who agree to further contact will be invited to participate in a 4.5 hour clinical examination day (Figure 3), where we will complete a comprehensive assessment of the participants' health, including a 75 g oral glucose tolerance test with blood sampling at 0, 30, 60 and 120 min, liver stiffness and steatosis assessed by transient elastography (FibroScan), whole-body DXA with visceral fat assessment, anthropometry, blood pressure and ECG, continuous glucose monitoring, and extensive blood sampling for markers of glycaemia, lipids and liver function. The data will be used in work package 3 to identify subphenotypes of prediabetes, which form the basis for the proposed study.
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\makebox[\textwidth][c]{\includegraphics[width=1.2\textwidth]{images/dp-next-visit1.pdf}}
+\caption{DP-Next clinical examination day (visit 1). Procedures are shown in the order they are performed; spacing is not proportional to time. CGM, continuous glucose monitoring; DXA, dual-energy X-ray absorptiometry; ECG, electrocardiogram; OGTT, oral glucose tolerance test; VFA, visceral fat assessment.}
+\label{fig-visit1}
+\end{figure}
+```
+
+## Methods and plan of investigation
+
+**Study design**
+
+This study is a cross-sectional physiological study, comparing substrate metabolism, energy expenditure and glucose patterns between low- and high-risk subphenotypes in prediabetes. Participants will be identified and recruited from the DP-Next study, a large Danish phenotyping study assessing heterogeneity among individuals at high risk of type 2 diabetes.
+
+**Study protocol**
+
+If potential candidates are eligible and give their written consent to participate, they will be invited to participate in a study protocol at SDCA, consisting of a one-hour pre-visit and an eight-hour study day in the whole-room indirect calorimeter (WRIC).
+
+[*Pre-visit*]{.underline}
+
+The one-hour pre-visit will be conducted 3 days prior to the study day. At the visit, we will the participant's weight, hight, waist- and hip circumference and do a DXA-scan to assess body composition. Additionally, the participant will be asked to wear a continuous glucose monitoring sensor (CGM) to make sure that the device reaches stable operation after its warm-up period before entering the calorimetry chamber [@malek2026]. Lastly, the participant will be supplied with standardised meals for two full days (starting the day after the pre-visit), with energy intake adjusted to the participant's expected total energy expenditure, to control substrate intake prior to measurements of energy expenditure and substrate metabolism.
+
+[*Preparation*]{.underline}
+
+Prior to the study day, the participant will be asked to eat the standardised meals handed out at the pre-visit and avoid strenuous exercise and alcohol three days before. The participant is instructed to fall asleep before midnight and fast 12 hours before the study day (water is permitted).
+
+[*Study day*]{.underline}
+
+The participant arrives fasted at 8.00 am. After screening for recent illness, blood pressure is measured and a peripheral venous catheter for blood sampling is inserted and an Actiheart 5 single-led ECG device is placed on the participant's chest. Participants then enter the calorimetry chamber for an eight-hour protocol consisting of a fasting resting period, a standardised mixed-meal test adjusted for expected energy expenditure and a 30-minute sub-maximal step test, followed by a recovery period. Blood samples will be taken at fasting state, at intervals after the meal and before and after exercise. All urine produced during the chamber stay will be collected. Dynamic glucose patterns, ECG, physical activity, heart rate and heart rate variability will be measured by a CGM- and an Actiheart 5 device. Figure 5 shows the detailed timeline of the protocol.
+
+**Participants and sample size**
+
+Participants will be identified and recruited from the DP-Next study, which includes Danish adults aged 40-54 years with an HbA1c of 42-47 mmol/mol. In DP-Next, metabolic heterogeneity is characterised by a data-driven clustering analysis based on OGTT-derived indices of insulin sensitivity and beta-cell function, body composition and organ-specific pathophysiology. In line with previous literature [@wagner2021], we expect this analysis to identify several subgroups with distinct underlying pathophysiology and risk of type 2 diabetes. However, as follow-up data will not be available in DP-Next before this study is conducted, the risk of each cluster cannot be observed directly. Instead, we will compare physiological characteristics of the DP-Next clusters with the subphenotypes described by Wagner et al. [@wagner2021], which differ in their risk of type 2 diabetes and related complications. The clusters that most closely resemble the subphenotypes with the highest and the lowest risk will define a high- and low-risk group, from which a total of 44 participants (22 per group) will be invited to participate. The sample size is based on a difference in ΔRER between individuals with type 2 diabetes and obese normoglycaemic controls (0.050 versus 0.093; pooled standard deviation approximately 0.043) [@weijer2013], corresponding to a Cohen's d of 1.01. With 22 participants per group (44 in total), the study has 90% power at a significance level of 5%.
+
+**Eligibility criteria**
+
+Participants are eligible if the had an HbA1c in the prediabetes range (42–47 mmol/mol) and were between 40-54 years at inclusion in DP-Next and provided a written informed consent. Exclusion criteria include severe claustrophobia, deemed unable to safely complete the study by the investigator, current pregnancy or breastfeeding, current glucose-lowering medication (e.g., metformin, SGLT-2 inhibitors, GLP-1 receptor agonists), record of any previous HbA1c ≥ 48 mmol/mol (routine care) or a diabetes diagnosis at any time, including after inclusion in DP-Next, medication affecting metabolic function (e.g. systemic glucocorticoids, thyroid hormone, beta-blockers, weight-loss medication) or known cardiovascular disease or other contraindication to the exercise protocol.
+
+**Outcomes and data**
+
+[*Energy expenditure and substrate metabolism*]{.underline}
+
+The primary outcome, metabolic flexibility, is defined as the change in the respiratory exchange ratio (ΔRER). Metabolic flexibility will be assessed throughout the protocol, focusing on ΔRER between fasting state and nutrition intake and between resting state and exercise protocols. Resting metabolic rate (RMR), physical activity-related energy expenditure (PAEE), thermic effect of food (TEF), RER and oxidation rates of carbohydrates, fats and proteins will be used to describe and analyse energy expenditure and substrate oxidation. All outcomes will be normalised to fat-free mass measured by DXA at the pre-visit, as this is the primary determinant for metabolic rate and energy expenditure [@chen2020].
+
+[*Wearables and biological samples*]{.underline}
+
+At the pre-visit, a CGM sensor will be applied to the back of the participant's arm to obtain dynamic glucose measurements every five minutes throughout the protocol. Continuous physical activity, heart and and ECG measurements will be collected through an Actiheart 5 device. Repeated blood samples will be taken at fasting state, 30, 60 and 120 minutes after the meal test and before and after the exercise test. All urine produced during the WRIC-protocol will be collected to measure urinary nitrogen, from which protein oxidation and non-protein respiratory exchange are calculated, allowing carbohydrate and fat oxidation rates to be derived [@chen2020].
+
+**Analysis**
+
+In the primary analysis, we will compare ΔRER between the low- and high-risk groups using a linear regression model with ΔRER as outcome and risk group as exposure. Fasting and postprandial RER-values will be used to calculate meal-induced ΔRER, while pre- and post-exercise RER-values will be used to calculated exercise-induced ΔRER in a separate model. RER will be calculated from total VCO₂ and VO₂ over pre-defined windows. Models will be adjusted for age, sex, and fat-free mass [@chen2020]. Energy expenditure and substrate oxidation rates will be analysed similarly. CGM-derived metrics, including mean glucose, standard deviation, coefficient of variation, time in range and mean amplitude of glycaemic excursions, calculated for the study day, will be compared between groups and related to measures of substrate oxidation using linear regression. All analyses will be performed in R [@rcoreteam].
+
+**Ethics and safety**
+
+The study will be notified to the Regional Committee on Research Ethics in Denmark and conducted according to the Declaration of Helsinki [@wma-th]. Data processing will be conducted in accordance with the General Data Protection Regulation of the EU [@RegulationEU20162016]. Participants receive written and oral information and give their written informed consent prior to participation and can withdraw at any time. Safety during the 8-hour stay is ensured by staff on site, an emergency call button and audio and visual contact with participants. Participants are screened for recent illness and contraindications before exercise, and insertion of the venous catheter and blood samples will be performed by a trained healthcare professional.
+
+**Timeline**
+
+The study will run from the start recruitment and inclusion in August 2027 to submitting a complete manuscript in December 2028. Key milestones are completed approvals (Aug 2027), 44 participants included (Jun 2028), a complete dataset (Sep 2028) and manuscript submission (Dec 2028). Figure 5 shows the full timeline of the study.
+
+```{r}
+library(ggplot2)
+library(dplyr)
+
+navy <- "#14213D"; teal <- "#0F766E"
+slate <- "#4B5D73"; grey <- "#C4C8CA"
+
+tasks <- tribble(
+  ~id, ~label, ~start, ~end, ~col,
+  1, "DP-Next data collection (350 participants in Aarhus)",
+  "2027-02-01", "2029-02-01", grey,
+  2, "Ethics notification, data management set-up and collaboration agreements",
+  "2027-05-01", "2027-08-01", slate,
+  3, "Recruitment and inclusion of participants for the proposed study (n = 44)",
+  "2027-08-01", "2028-06-01", teal,
+  4, "Data processing and laboratory analyses",
+  "2028-06-01", "2028-09-01", navy,
+  5, "Statistical analysis and manuscript",
+  "2028-09-01", "2028-12-01", navy
+) %>%
+  mutate(start = as.Date(start), end = as.Date(end), y = 6 - id)
+
+p <- ggplot() +
+  geom_segment(data = tasks,
+               aes(x = start, xend = end, y = y, yend = y, colour = col),
+               linewidth = 7, lineend = "butt") +
+  scale_colour_identity() +
+  geom_text(data = tasks, aes(x = start, y = y + 0.38, label = label),
+            hjust = 0, size = 3.3, colour = navy) +
+  scale_x_date(limits = as.Date(c("2027-01-01", "2029-06-01")),
+               breaks = seq(as.Date("2027-02-01"), as.Date("2029-05-01"), by = "3 months"),
+               date_labels = "%b %Y", expand = c(0, 0)) +
+  scale_y_continuous(limits = c(0.5, 5.8)) +
+  theme_minimal(base_family = "sans") +
+  theme(panel.grid.major.y = element_blank(),
+        panel.grid.minor = element_blank(),
+        panel.grid.major.x = element_line(colour = "#E6EAEC"),
+        axis.title = element_blank(),
+        axis.text.y = element_blank(),
+        axis.text.x = element_text(colour = slate, size = 8),
+        plot.background = element_rect(fill = "white", colour = NA),
+        plot.margin = margin(6, 10, 6, 6))
+
+dir.create("images", showWarnings = FALSE)
+ggsave("images/gantt.pdf", p, width = 7.2, height = 2.9)
+```
+
+![Timeline of the proposed study](images/gantt.pdf){fig-pos="H" width="100%"}
+
+**Potential pitfalls**
+
+Definition of the risk groups: As recruitment starts six months after DP-Next data collection begins, the data-driven clustering will not be complete when the first participants are included. Groups will therefore initially be defined from pre-specified criteria that approximate the subphenotypes described by Wagner et al. [@wagner2021], and will be confirmed against the DP-Next clusters when available. Recruitment and withdrawal: The eight-hour study day is demanding for participants. We will invite more candidates than needed and schedule participants well in advance. Inclusion of 44 participants over ten months corresponds to approximately one participant per week, which is feasible given the capacity of the chambers. Variability in RER: Because RER is sensitive to recent diet, exercise and sleep, preparation before the study day can affect the measurements. This is limited by standardised meals, instructions to refrain from exercise and alcohol, a fixed fasting period and reporting of deviations in accordance to RICORS 1.0 [@chen2020].
+
+**Novelty and importance of this work**
+
+The aims of this research project fit into the current need for more effective prevention of type 2 diabetes. The project encompasses a unique combination of individuals representing low- and high-risk subphenotypes of prediabetes, identified in the large Danish DP-Next study, and a state-of-the-art whole-room indirect calorimetry facility to assess energy expenditure and substrate metabolism. By testing whether data-driven subphenotypes differ in these characteristics, the study links the heterogeneity in prediabetes to underlying physiology. This serves as an important step towards a deeper understanding of prediabetes, which is necessary to identify high-risk individuals and develop more targeted prevention approaches.
+
+**Facilities available**
+
+[*Research environment and facilities*]{.underline}
+
+The proposed study will be conducted at SDCA, a part of Aarhus University Hospital. SDCA holds two advanced metabolic chambers designed by Maastricht Instruments [@beer2024], as well as expertise in system calibration and data extraction and management. The research environment at SDCA encompasses expertise in all fields related to this project, including epidemiology, data science and human metabolism. Researchers within these fields have all been consulted in the process of writing this grant application to ensure novelty and feasibility of the study, and will be available for supervision before, during and after the study is conducted.
+
+[*Biobank and data management*]{.underline}
+
+Blood and urine samples from all participants will be stored in a research biobank at Aarhus University Hospital (AUH) at −80 °C until analysis by laboratory staff at AUH. After completing all analyses, excess biological material will be stored for future research with the participants' consent. Demographic and anthropometric data and results from DXA will be collected and managed in REDCap [@harris2009; @harris2019]. Raw time-series data from the WRIC, CGM and Actiheart 5 will be stored on GenomeDK, which is a high-performance infrastructure for research located at Aarhus University [@genomedk]. WRIC data are collected on an offline computer and afterwards transferred. All data will be pseudonymised and connected to the participant via a participant ID, which also links to the participant's data in DP-Next.
+
+## Collaborative arrangements
+
+A signed letter of confirmation from each collaborator is required. In addition to information which the collaborators feel relevant to the application, this letter should contain the following sentence: “I herewith confirm that I have read and agreed with the scientific protocol of this application. The application is feasible and includes novel aspects that will advance scientific knowledge in this field and that the protocol of this project is in accordance with the requirements outlined in the Announcement for this Programme”.
+
+## References
